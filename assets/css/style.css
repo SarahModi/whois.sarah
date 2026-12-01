@@ -165,3 +165,13 @@ footer a{display:block;color:var(--dim);text-decoration:none;padding:3px 0}foote
         grid-template-columns: 1fr;
     }
 }
+
+.card-link {
+    display: block;
+    text-decoration: none;
+    color: inherit;
+}
+
+.card-link:hover .card {
+    transform: translateY(-4px);
+}
