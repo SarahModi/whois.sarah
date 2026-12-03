@@ -172,6 +172,17 @@ footer a{display:block;color:var(--dim);text-decoration:none;padding:3px 0}foote
     color: inherit;
 }
 
+.achievement-image {
+    display: block;
+    width: 100%;
+    height: auto;
+    max-height: 340px;
+    object-fit: contain;
+    margin: 22px 0;
+    border-radius: 10px;
+    border: 1px solid rgba(255,255,255,0.12);
+}
+
 .card-link:hover .card {
     transform: translateY(-4px);
 }
