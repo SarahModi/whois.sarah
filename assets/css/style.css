@@ -183,6 +183,24 @@ footer a{display:block;color:var(--dim);text-decoration:none;padding:3px 0}foote
     border: 1px solid rgba(255,255,255,0.12);
 }
 
+.achievement-proof {
+    width: 110px;
+    height: 72px;
+    margin: 18px 0;
+    overflow: hidden;
+    border-radius: 8px;
+    border: 1px solid rgba(255,255,255,0.12);
+    background: rgba(255,255,255,0.04);
+}
+
+.achievement-proof img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    opacity: 0.85;
+}
+
 .card-link:hover .card {
     transform: translateY(-4px);
 }
