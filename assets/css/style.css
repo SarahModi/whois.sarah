@@ -183,14 +183,40 @@ footer a{display:block;color:var(--dim);text-decoration:none;padding:3px 0}foote
     border: 1px solid rgba(255,255,255,0.12);
 }
 
+.hall-card {
+    display: block;
+    color: inherit;
+    text-decoration: none;
+}
+
+.hall-content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+}
+
+.hall-content h3 {
+    margin: 12px 0 6px;
+}
+
+.hall-content p {
+    margin: 5px 0;
+}
+
+.hall-link {
+    margin-top: 16px !important;
+    font-size: 0.85rem;
+    opacity: 0.7;
+}
+
 .achievement-proof {
+    flex-shrink: 0;
     width: 110px;
     height: 72px;
-    margin: 18px 0;
     overflow: hidden;
     border-radius: 8px;
     border: 1px solid rgba(255,255,255,0.12);
-    background: rgba(255,255,255,0.04);
 }
 
 .achievement-proof img {
@@ -198,7 +224,17 @@ footer a{display:block;color:var(--dim);text-decoration:none;padding:3px 0}foote
     height: 100%;
     object-fit: cover;
     object-position: center;
-    opacity: 0.85;
+}
+
+@media (max-width: 480px) {
+    .hall-content {
+        gap: 12px;
+    }
+
+    .achievement-proof {
+        width: 78px;
+        height: 58px;
+    }
 }
 
 .card-link:hover .card {
